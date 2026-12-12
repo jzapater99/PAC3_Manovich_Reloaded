@@ -2,7 +2,11 @@
 
 ## De l'espai físic a l'espai digital: noves formes d'hibridació mitjançant el programari
 
+**Cultura Digital – Universitat Oberta de Catalunya (UOC)**
+
 **Autoria:** Judit Zapater
+
+**Data:** Desembre de 2026
 ---
 
 ## 1. Introducció

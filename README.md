@@ -4,9 +4,9 @@
 
 **Cultura Digital – Universitat Oberta de Catalunya (UOC)**
 
-**Autoria:** Judit Zapater
+**Autoria: Judit Zapater**
 
-**Data:** Desembre de 2026
+**Data: Desembre de 2026**
 ---
 
 ## 1. Introducció

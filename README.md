@@ -95,5 +95,24 @@ Finalment, l’elaboració d’aquest treball en el repositori públic de GitHub
 ---
 
 ## 5. Bibliografia i webgrafia
+**Gea Megías, M. (2022)**. Herramientas y metodología crowdsourcing para la participación y creación colectiva de conocimiento abierto. A J. Alberich i D. Sánchez-Mesa, *Transmedialización y crowdsourcing en la cultura mediática contemporánea*. Editorial Universidad de Granada. https://github.com/mgea/CCpapers/tree/main/MetodologiaCrowdsourcing
+
+**Google. (2023a, 8 de febrer)**.* New ways Maps is getting more immersive and sustainable*. https://blog.google/products-and-platforms/products/maps/sustainable-immersive-maps-announcements/ 
+
+**Google. (2023b, 2 de novembre)**. *How we built Immersive View for routes on Maps*. https://blog.google/products-and-platforms/products/maps/google-maps-immersive-view-routes/ 
+
+**Google. (2023c, 14 de juny)**. *Tres novedades de Google Maps para planificar tus viajes y explorar*. https://blog.google/intl/es-es/productos/informacion/2023_06_tres-novedades-de-google-maps-para/ 
+
+**Google Maps**. https://maps.google.com/
+
+**IKEA Kreativ**. https://www.ikea.com/es/es/home-design/
+
+**IKEA. (2022)**. *IKEA launches new AI-powered, digital experience empowering customers to create lifelike room designs*. https://www.ikea.com/us/en/newsroom/corporate-news/ikea-launches-new-ai-powered-digital-experience-empowering-customers-to-create-lifelike-room-designs-pub58c94890/
+
+**IKEA. (2023, 3 de maig)**. *La nueva herramienta inteligente de IKEA llega a España para diseñar tu hogar*. https://www.ikea.com/es/es/newsroom/corporate-news/la-nueva-herramienta-inteligente-de-ikea-llega-a-espana-para-disenar-tu-hogar-pubf68390d0/ 
+
+**Manovich, L. (2013)**. *El software toma el mando*. Editorial UOC.
+
+---
 
 ## 6. Llicència

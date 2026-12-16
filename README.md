@@ -72,7 +72,7 @@ Un altre aspecte interessant és el paper actiu que adopta l’usuari, que deixa
 ![Edició del mobiliari](imatges/ikea_edicio.jpg)
 *Incorporació i personalització de models tridimensionals del catàleg comercial. Captura pròpia d’IKEA Kreativ*
 
-Per que fa al resultat final, considero que l’eina és útil per imaginar una nova distribució, tot i que es nota que els mobles són elements digitals superposats. A més, durant el procés he tingut dificultats per moure i girar els objectes a causa de les dimensions reduïdes de la pantalla mòbil, i per poder guardar el disseny i visualitzar-lo posteriorment des de l’ordinador, el qual no ha estat possible per incompatibilitat del maquinari, he hagut d’iniciar sessió.
+Per que fa al resultat final, considero que l’eina és útil per imaginar una nova distribució, tot i que es nota que els mobles són elements digitals superposats. A més, durant el procés he tingut dificultats per moure i girar els objectes a causa de les dimensions reduïdes de la pantalla mòbil, i per poder guardar el disseny he hagut d’iniciar sessió i posteriorment he pogut visualitzar-lo des de l'ordinador, però no editar-lo a causa d'una incompatibilitat del maquinari.
 
 ![Resultat final del disseny](imatges/ikea_resultat.jpg)
 *Resultat final de la transformació digital de l’estança. Captura pròpia d’IKEA Kreativ*

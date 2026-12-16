@@ -82,6 +82,15 @@ En definitiva, considero que IKEA Kreativ no és únicament una eina creativa, s
 ---
 
 ## 4. Reflexió 
+Després d’experimentar amb aquestes dues eines, considero que els conceptes plantejats per Manovich l’any 2013 continuen sent presents en moltes de les aplicacions que usem actualment, fins i tot en activitats tan quotidianes com consultar un mapa o renovar una habitació.
+
+Tot i que Google Maps Immersive View i IKEA Kreativ tenen finalitats diferents, totes dues parteixen d’imatges del món físic i les transformen mitjançant la fusió de diferents tècniques del programari, amb la principal diferència que, mentre que la primera ens permet explorar un espai, la segona ens permet modificar-ne la representació i imaginar noves possibilitats.
+
+A través de l’experimentació personal, he pogut observar que els resultats no sempre són completament realistes i que l’experiència també està condicionada per les característiques del dispositiu i de la interfície. Això m’ha portat a reflexionar sobre el fet que el programari no és una eina neutral, ja que les seves possibilitats i limitacions influeixen en la nostra manera de percebre, interpretar i interactuar amb la realitat; al mateix temps que aquestes opcions també estan condicionades per les decisions i els interessos de les empreses que els desenvolupen, de manera que el programari no només transforma els mitjans, sinó que també incideix en els nostre hàbits i en la nostra forma de relacionar-nos amb l’entorn.
+
+En definitiva, la hibridació no consisteix simplement en combinar diferents mitjans, sinó en transformar les propietats i generar noves formes de representació i interacció que no serien possibles amb cadascun d’aquests per separat.
+
+Finalment, l’elaboració d’aquest treball en el repositori públic de GitHub m’ha permès familiaritzar-me amb una nova manera de compartir continguts que es relaciona amb els conceptes de la cultura participativa i coneixement obert (Gea Megías, 2022), ja que facilita que altres persones puguin consultar el treball, reutilitzar el contingut i proposar millores.
 
 ---
 

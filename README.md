@@ -2,8 +2,6 @@
 
 ## De l'espai físic a l'espai digital: noves formes d'hibridació mitjançant el programari
 
----
-
 Cultura Digital – Universitat Oberta de Catalunya (UOC)
 
 Autoria: Judit Zapater
@@ -50,8 +48,42 @@ En definitiva, considero que aquestes formes de representació són molt útils 
 ---
 
 ## 3. Cas 2: IKEA Kreativ (2022)
+Tradicionalment, quan es volía renovar una habitació, es consultaven catàlegs de mobiliari i s’intentava imaginar com quedarien els nous mobles. Però, què passaria si es pogués modificar directament una fotografia de l'habitació?
+
+Aquesta és la proposta d’**IKEA Kreativ**, una eina de disseny d’interiors presentada l’any 2022 i incorporada al mercat espanyol el maig de 2023 (IKEA,2023). Aquesta tecnologia permet capturar un espai físic, eliminar el mobiliari existent i incorporar productes virtuals del catàleg comercial.
+
+![Estança original](imatges/ikea_original.jpg)
+*Captura digital de l’espai físic original. Captura pròpia d’IKEA Kreativ*
+
+Seguint el plantejament de Manovich (2013), que relaciona la hibridació amb la combinació de tècniques que anteriorment pertanyien a mitjans diferents, en el cas d’IKEA Kreativ, es pot identificar una fusió entre: la **fotografia digital**, l’**edició d’imatges** i el **modelatge tridimensional**. Segons IKEA (2022), l’eina utilitza tècniques de fotografia computacional, xarxes neuronals per reconèixer els objectes i algoritmes de visió estereoscòpica per interpretar la geometria de l’espai.
+
+El més interessant d’aquesta hibridació és que les tècniques no funcionen de manera independent: la fotografia deixa de ser una representació estàtica de la realitat i adquireix propietats pròpies dels programes de disseny tridimensional, mentre que els productes del catàleg deixen de ser simples imatges i es converteixen en models que es poden situar, moure i girar dins de la representació de l’estança. Aquesta fusió de dades bidimensionals i tridimensionals, combinada amb  tècniques genèriques de programari, com sel·leccionar, cercar, eliminar i guardar, acaba generant una nova experiència interactiva.
+
+![Reconeixement dels objectes](imatges/ikea_reconeixement.jpg)
+*Reconeixement i delimitació dels objectes presents a l’estança. Captura pròpia d’IKEA Kreativ*
+
+Durant la meva exploració, he trobat que és una eina bastant intuitïva si s’està familiaritzat amb l'ús d’aplicacions digitals, tot i que he trobat a faltar una petita guia inicial, i el que més m’ha sorprès és la capacitat del programari per eliminar el mobiliari i reconstruir les partes de l’estança que quedaven ocultes, fins i tot ha substituït una cortina per una paret, un detall que evidencia que el programari no només representa la realitat, sinó que també la interpreta.
+
+![Estança sense mobiliari](imatges/ikea_buidatge.jpg)
+*Eliminació del mobiliari i reconstrucció digital de l’espai. Captura pròpia d’IKEA Kreativ*
+
+Un altre aspecte interessant és el paper actiu que adopta l’usuari, que deixa de ser un simple consumidor del catàleg per a convertir-se també en creador del seu propi disseny, un fenomen que pot relacionar amb el concepte de **prosumidor** (Gea Megías, 2022).
+
+![Edició del mobiliari](imatges/ikea_edicio.jpg)
+*Incorporació i personalització de models tridimensionals del catàleg comercial. Captura pròpia d’IKEA Kreativ*
+
+Per que fa al resultat final, considero que l’eina és útil per imaginar una nova distribució, tot i que es nota que els mobles són elements digitals superposats. A més, durant el procés he tingut dificultats per moure i girar els objectes a causa de les dimensions reduïdes de la pantalla mòbil, i per poder guardar el disseny i visualitzar-lo posteriorment des de l’ordinador, el qual no ha estat possible per incompatibilitat del maquinari, he hagut d’iniciar sessió.
+
+![Resultat final del disseny](imatges/ikea_resultat.jpg)
+*Resultat final de la transformació digital de l’estança. Captura pròpia d’IKEA Kreativ*
+
+En definitiva, considero que IKEA Kreativ no és únicament una eina creativa, sinó també comercial, ja que les possibilitats de disseny estan condicionades pels productes del seu catàleg, d’aquesta manera, el programari transforma tant la nostra manera de representar i modificar els espais com els nostres hàbits de consum.
+
+---
 
 ## 4. Reflexió 
+
+---
 
 ## 5. Bibliografia i webgrafia
 

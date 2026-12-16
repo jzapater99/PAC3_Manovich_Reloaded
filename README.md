@@ -116,3 +116,8 @@ Finalment, l’elaboració d’aquest treball en el repositori públic de GitHub
 ---
 
 ## 6. Llicència
+© 2026 Judit Zapater.
+El contingut textual original d'aquest treball es publica sota la llicència  [Creative Commons Reconeixement-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca).
+Aquesta llicència permet compartir, reutilitzar i adaptar el contingut original del treball amb finalitats no comercials, sempre que es reconegui l'autoria, s'indiquin els canvis realitzats i es mantingui la mateixa llicència en les obres derivades.
+Les captures de pantalla queden excloses d'aquesta llicència.
+[![CC BY-NC-SA 4.0](https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca)
